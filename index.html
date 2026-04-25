@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rimpa Paul | Luxury Makeup Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gold:#b89c5a;
+  --text:#111;
+  --muted:#6f6f6f;
+  --border:#e9e9e9;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#fff;
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  background:#fff;
+  border-bottom:1px solid var(--border);
+}
+
+.nav-inner{
+  padding:16px 20px;
+  text-align:center;
+  font-family:'Playfair Display';
+  letter-spacing:3px;
+  color:var(--gold);
+}
+
+/* HERO */
+.hero{
+  padding:80px 20px 40px;
+  text-align:center;
+}
+
+.hero h1{
+  font-family:'Playfair Display';
+  font-size:42px;
+  line-height:1.1;
+}
+
+.hero span{
+  color:var(--gold);
+}
+
+.hero p{
+  margin-top:12px;
+  font-size:14px;
+  color:var(--muted);
+  line-height:1.6;
+}
+
+/* STRIP */
+.strip{
+  padding:14px;
+  text-align:center;
+  font-size:12px;
+  color:var(--muted);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+
+/* GRID */
+.grid{
+  padding:20px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:14px;
+}
+
+.card{
+  border:1px solid var(--border);
+  padding:22px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover{
+  border-color:var(--gold);
+  transform:translateY(-4px);
+}
+
+.card h3{
+  font-family:'Playfair Display';
+  font-size:18px;
+  margin-bottom:6px;
+}
+
+.card p{
+  font-size:13px;
+  color:var(--muted);
+  line-height:1.6;
+}
+
+/* FEATURE */
+.feature{
+  margin:20px;
+  padding:20px;
+  border:1px solid var(--gold);
+  border-radius:12px;
+  text-align:center;
+}
+
+.feature h2{
+  font-family:'Playfair Display';
+  font-size:22px;
+}
+
+.feature span{
+  color:var(--gold);
+}
+
+/* ABOUT */
+.about{
+  padding:30px 20px;
+}
+
+.about h2{
+  font-family:'Playfair Display';
+  font-size:22px;
+  margin-bottom:8px;
+}
+
+.about p{
+  font-size:13px;
+  color:var(--muted);
+  line-height:1.7;
+}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+  padding:50px 20px;
+  border-top:1px solid var(--border);
+}
+
+.contact h3{
+  font-family:'Playfair Display';
+  font-size:20px;
+}
+
+.contact p{
+  margin-top:10px;
+  font-size:16px;
+  color:var(--text);
+  font-weight:600;
+}
+
+.contact small{
+  display:block;
+  margin-top:8px;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* DESKTOP */
+@media(min-width:900px){
+  .hero h1{font-size:54px;}
+  .grid{
+    grid-template-columns:repeat(2,1fr);
+    max-width:900px;
+    margin:auto;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-inner">RIMPA PAUL</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>
+    Luxury Bridal<br>
+    <span>Makeup Studio</span>
+  </h1>
+
+  <p>
+    Elegant bridal transformations with soft glam, Bengali bridal artistry,
+    and flawless HD makeup for modern brides.
+  </p>
+</section>
+
+<!-- SERVICES STRIP -->
+<div class="strip">
+  Bridal • Bengali Bridal • HD Makeup • Party Glam • Luxury Finish
+</div>
+
+<!-- SERVICES -->
+<section class="grid">
+
+  <div class="card">
+    <h3>About Rimpa Paul</h3>
+    <p>
+      Professional makeup artist focused on clean, elegant and natural luxury bridal looks.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Bridal Makeup</h3>
+    <p>
+      Soft, timeless bridal transformation designed for photography and long-lasting elegance.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Bengali Bridal</h3>
+    <p>
+      Traditional red and gold bridal styling with refined modern finishing touch.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>HD Makeup</h3>
+    <p>
+      High-definition flawless skin makeup for camera-ready professional results.
+    </p>
+  </div>
+
+</section>
+
+<!-- FEATURE -->
+<section class="feature">
+  <h2><span>100+ Brides</span> Transformed with Elegance</h2>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>Luxury Experience</h2>
+  <p>
+    Each makeup look is carefully designed with attention to skin tone, facial structure,
+    and soft blending techniques to achieve a premium bridal finish.
+  </p>
+</section>
+
+<!-- CONTACT (ONLY NUMBER) -->
+<section class="contact">
+  <h3>Direct Contact</h3>
+  <p>+91 6287113334</p>
+  <small>Call for booking & appointment confirmation</small>
+</section>
+
+</body>
+</html>
